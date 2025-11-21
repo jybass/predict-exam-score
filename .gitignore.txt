@@ -1,0 +1,8 @@
+# Python cache e ficheiros compilados
+__pycache__/
+*.pyc
+
+# Ambientes virtuais (se usares)
+venv/
+.env
+.DS_Store
